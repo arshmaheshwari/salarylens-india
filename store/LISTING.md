@@ -26,11 +26,11 @@ SalaryLens India adds a small salary estimate in Indian rupees next to every rol
 • monthly in-hand pay after PF and new-regime tax
 • what the same role pays today
 • a confidence level and one line of reasoning
-• quick links to check AmbitionBox, Glassdoor and Naukri
+• quick links to compare on popular salary sites
 
 Internships show a monthly stipend. Freelance and self-employed roles show "Varies". A chip under the name shows the person's estimated current CTC.
 
-On job posts (LinkedIn Jobs, Naukri, Indeed, Instahyre, Wellfound, and careers pages on Greenhouse, Lever, Workday, Ashby and SmartRecruiters) a small card estimates the pay for the role, and shows the stated salary if the post has one. On any other page, click the toolbar icon and then "Estimate this page".
+On job posts on LinkedIn and popular Indian job boards, a small card estimates the pay for the role and shows the stated salary if the post has one. On any other page, click the toolbar icon and then "Estimate this page".
 
 HOW IT WORKS
 SalaryLens uses your own AI key: Google Gemini (free tier) or Anthropic Claude. Paste the key into Settings once. Estimates come from the AI model's knowledge of the Indian job market, guided by typical pay bands by role and company type. They are estimates, not actual pay.
@@ -42,7 +42,7 @@ PRIVACY
 • Estimates are cached in your browser for 7 days. One click in Settings clears them.
 • Automatic pills and job cards can each be turned off in Settings.
 
-SalaryLens India is an independent tool. It is not affiliated with, endorsed by or sponsored by LinkedIn, Naukri, Indeed, AmbitionBox, Glassdoor, Google or Anthropic.
+SalaryLens India is an independent tool. It is not affiliated with, endorsed by or sponsored by LinkedIn or any job site.
 ```
 
 **Graphics:**
