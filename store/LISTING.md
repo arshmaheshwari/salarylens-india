@@ -55,7 +55,7 @@ SalaryLens India is an independent tool. It is not affiliated with, endorsed by 
 
 The screenshots use a made-up profile ("Priya Sharma") and example numbers on a mock page. They show no real person and no LinkedIn logo. Employer logos (Flipkart, Infosys, Zoho, Razorpay) appear only as the company icons a profile or job post would show. If a reviewer objects to them, swap in plain initials and re-upload.
 
-**Website / support URL:** your GitHub repo or the page that hosts the privacy policy.
+**Website / support URL:** https://github.com/arshmaheshwari/salarylens-india
 
 ---
 
@@ -99,7 +99,7 @@ SalaryLens India shows AI-generated salary estimates in Indian rupees for the jo
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose.
 - I do not use or transfer user data to determine creditworthiness or for lending purposes.
 
-**Privacy policy URL:** the public address of `store/privacy-policy.html` once hosted. See "Hosting the privacy policy" below.
+**Privacy policy URL:** https://arshmaheshwari.github.io/salarylens-india/store/privacy-policy.html
 
 ---
 
