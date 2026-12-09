@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <title>SalaryLens India: Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="logo" aria-hidden="true">₹</span>
+      <div>
+        <h1>SalaryLens India <span class="ver" id="ver"></span></h1>
+        <p class="sub">AI salary estimates for Indian jobs. Your key stays in this browser.</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>AI provider</h2>
+      <div class="segmented" role="radiogroup" aria-label="AI provider">
+        <label><input type="radio" name="provider" value="gemini"><span>Google Gemini</span></label>
+        <label><input type="radio" name="provider" value="claude"><span>Anthropic Claude</span></label>
+      </div>
+
+      <div id="geminiFields" class="fields">
+        <label class="field">
+          <span>Gemini API key</span>
+          <div class="key-wrap">
+            <input id="geminiKey" type="password" placeholder="AIza…" spellcheck="false" autocomplete="off">
+            <button type="button" class="reveal" data-for="geminiKey">Show</button>
+          </div>
+        </label>
+        <div class="hint">
+          <strong>Get a free Gemini key in a minute</strong>
+          <ol>
+            <li>Open <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> and sign in with Google.</li>
+            <li>Click <em>Create API key</em> and copy it.</li>
+            <li>Paste it above and save. The free tier is enough for normal use.</li>
+          </ol>
+        </div>
+        <label class="field">
+          <span>Model</span>
+          <input id="geminiModel" type="text" spellcheck="false" placeholder="gemini-3.5-flash-lite">
+        </label>
+        <p class="small">The default, <code>gemini-3.5-flash-lite</code>, is the fastest. For more careful estimates try <code>gemini-3.8-flash</code> (slower on the free tier). Model names change over time. See the current list at <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">ai.google.dev</a>. <code>gemini-flash-latest</code> always points to the newest Flash.</p>
+      </div>
+
+      <div id="claudeFields" class="fields" hidden>
+        <label class="field">
+          <span>Anthropic API key</span>
+          <div class="key-wrap">
+            <input id="claudeKey" type="password" placeholder="sk-ant-…" spellcheck="false" autocomplete="off">
+            <button type="button" class="reveal" data-for="claudeKey">Show</button>
+          </div>
+        </label>
+        <p class="small">Create a key at <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a>. Paid per use; one profile costs a fraction of a rupee with Haiku.</p>
+        <label class="field">
+          <span>Model</span>
+          <input id="claudeModel" type="text" spellcheck="false" placeholder="claude-haiku-5-5">
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>On pages</h2>
+      <label class="toggle">
+        <span class="t-text"><span>Salary pills on LinkedIn profiles</span><small>Adds an estimate next to every role in Experience.</small></span>
+        <input id="autoLinkedIn" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span>
+      </label>
+      <label class="toggle">
+        <span class="t-text"><span>Estimate card on job posts</span><small>LinkedIn Jobs, Naukri, Indeed, Instahyre, Wellfound and careers pages.</small></span>
+        <input id="autoJobs" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span>
+      </label>
+      <p class="small">When these are off, use the toolbar button to estimate a page on demand.</p>
+    </section>
+
+    <div class="bar">
+      <button id="save" class="primary" type="button">Save</button>
+      <button id="test" class="secondary" type="button">Test key</button>
+      <span id="status" class="status" role="status"></span>
+    </div>
+
+    <section class="quiet">
+      <h2>Data</h2>
+      <p class="small">Estimates are cached on this device for 7 days so a profile is only sent once.</p>
+      <button id="clear" class="secondary" type="button">Clear cached estimates</button>
+    </section>
+
+    <footer>AI estimate, not actual pay. Page text is sent to your chosen AI provider. Only the Experience section or the job description is sent, never the whole page or the person's name.</footer>
+  </main>
+
+  <script src="../common/format.js"></script>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

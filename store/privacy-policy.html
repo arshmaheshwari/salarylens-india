@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>SalaryLens India: Privacy Policy</title>
+<style>
+  :root { --text: #1d1d1f; --text-2: #6e6e73; --bg: #fff; --line: rgba(0,0,0,.08); --accent: #0F7B5F; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --text-2: #a1a1a6; --bg: #1c1c1e; --line: rgba(255,255,255,.1); --accent: #34D3A0; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 40px 0 8px; letter-spacing: -0.01em; }
+  p, li { color: var(--text); }
+  .meta { color: var(--text-2); margin: 0 0 32px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SalaryLens India: Privacy Policy</h1>
+  <p class="meta">Last updated: 10 December 2026</p>
+
+  <p>SalaryLens India ("the extension") is a Chrome extension that shows AI-generated salary estimates in Indian rupees for jobs on LinkedIn profiles, job posts and other pages. This policy explains what data the extension handles, where it goes, and what stays on your device.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>There is no SalaryLens account, server, analytics or tracking. The developer never receives your data.</li>
+    <li>To make an estimate, the extension sends job-related text to the AI provider you choose (Google Gemini or Anthropic Claude), using your own API key.</li>
+    <li>A person's name is never sent.</li>
+    <li>Your settings, your API key and cached estimates stay in your browser.</li>
+  </ul>
+
+  <h2>Data stored on your device</h2>
+  <p>The extension uses Chrome's local extension storage (<code>chrome.storage.local</code>). It is not synced to other devices and is not sent to the developer.</p>
+  <table>
+    <tr><th>What</th><th>Why</th><th>How long</th></tr>
+    <tr><td>Your settings (provider, model, on/off switches)</td><td>To remember your choices</td><td>Until you change them or remove the extension</td></tr>
+    <tr><td>Your AI API key</td><td>To call the AI provider you chose</td><td>Until you delete it in Settings or remove the extension</td></tr>
+    <tr><td>Salary estimates</td><td>So the same profile or job post is not sent to the AI again</td><td>7 days at most, and up to 400 items. "Clear cached estimates" in Settings deletes them at once.</td></tr>
+  </table>
+
+  <h2>Data sent to your AI provider</h2>
+  <p>When the extension makes an estimate, it sends only the text needed for it, from the background of the extension directly to the provider you selected:</p>
+  <ul>
+    <li><strong>LinkedIn profiles:</strong> for each role in the Experience section, the job title, company, employment type, dates, location and the first part of the role description. Also the profile's headline and location, and the list of roles for context. <strong>The person's name is not sent.</strong></li>
+    <li><strong>Job posts and other pages:</strong> the page address, the job heading, the top of the post, the job description (up to about 6,000 characters) and any salary text shown on the page.</li>
+    <li><strong>Your API key</strong>, which the provider requires to accept the request.</li>
+  </ul>
+  <p>The providers handle this data under their own terms and privacy policies:</p>
+  <ul>
+    <li>Google Gemini API: <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">ai.google.dev/gemini-api/terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>. Note that on Google's free tier, Google may use submitted content to improve its products.</li>
+    <li>Anthropic Claude API: <a href="https://www.anthropic.com/legal/privacy" rel="noopener">anthropic.com/legal/privacy</a>.</li>
+  </ul>
+
+  <h2>When data is sent</h2>
+  <ul>
+    <li>On LinkedIn profiles and supported job sites, automatically when the page shows a profile's Experience section or a job post, if the matching switch is on in Settings. Both switches can be turned off.</li>
+    <li>On any other site, only when you click "Estimate this page" in the toolbar popup.</li>
+  </ul>
+
+  <h2>What the extension does not do</h2>
+  <ul>
+    <li>It does not sell, rent or share data with anyone other than the AI provider you chose.</li>
+    <li>It does not use data for advertising, profiling, credit or lending decisions.</li>
+    <li>It does not read your browsing history, messages, cookies or passwords.</li>
+    <li>It does not load or run code from the internet.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>Turn automatic estimates on or off for LinkedIn and job sites in Settings.</li>
+    <li>Delete cached estimates with "Clear cached estimates" in Settings.</li>
+    <li>Delete your API key by clearing the field in Settings and saving.</li>
+    <li>Removing the extension deletes everything it stored.</li>
+  </ul>
+
+  <h2>About estimates</h2>
+  <p>Estimates are generated by an AI model and are not actual pay data. SalaryLens India is not affiliated with LinkedIn, Naukri, Indeed, AmbitionBox, Glassdoor, Google or Anthropic.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted at this address with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:YOUR-CONTACT-EMAIL">YOUR-CONTACT-EMAIL</a></p>
+</main>
+</body>
+</html>

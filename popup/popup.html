@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <title>SalaryLens India</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">₹</span>
+      <span class="name">SalaryLens India</span>
+      <span class="tag" id="ver"></span>
+    </div>
+    <button id="settingsBtn" class="icon-btn" type="button" aria-label="Settings" title="Settings">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+    <section id="vSetup" class="view intro" hidden>
+      <div class="glyph" aria-hidden="true">₹</div>
+      <h1>Add your API key</h1>
+      <p class="sub">SalaryLens uses your own AI key. Gemini is free and takes a minute to set up.</p>
+      <button id="setupBtn" class="primary" type="button">Open Settings</button>
+    </section>
+
+    <section id="vHome" class="view intro" hidden>
+      <div class="glyph" aria-hidden="true">₹</div>
+      <h1>What does this pay?</h1>
+      <p class="sub" id="homeSub">Estimates in INR for LinkedIn profiles, job posts and careers pages.</p>
+      <button id="scanBtn" class="primary" type="button">Estimate this page</button>
+    </section>
+
+    <section id="vLoading" class="view intro" hidden aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loadingText" class="sub">Reading the page</p>
+    </section>
+
+    <section id="vResult" class="view" hidden>
+      <div id="rEyebrow" class="eyebrow">Estimated CTC</div>
+      <div id="rHero" class="hero"></div>
+      <div id="rRange" class="range"></div>
+      <div class="bar" aria-hidden="true"><div id="rFill" class="bar-fill"></div><div id="rMid" class="bar-mid"></div></div>
+
+      <div class="who">
+        <div id="rRole" class="role"></div>
+        <div id="rMeta" class="meta"></div>
+      </div>
+
+      <div id="rStated" class="stated" hidden></div>
+
+      <dl class="group" id="rRows"></dl>
+
+      <p id="rReason" class="reason"></p>
+      <p id="rCaveat" class="caveat"></p>
+
+      <div class="links" id="rLinks"></div>
+    </section>
+
+    <section id="vError" class="view intro" hidden>
+      <div class="glyph muted-glyph" aria-hidden="true">!</div>
+      <p id="errText" class="sub"></p>
+      <div class="actions">
+        <button id="errAction" class="primary" type="button" hidden></button>
+        <button id="errBack" class="text-btn" type="button">Back</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>AI estimate, not actual pay. Page text is sent to your chosen AI provider.</footer>
+
+  <script src="../common/format.js"></script>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

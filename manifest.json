@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "SalaryLens India",
+  "short_name": "SalaryLens",
+  "version": "3.1.0",
+  "description": "AI salary estimates in INR next to every job on LinkedIn profiles, on job posts, and on any page.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "SalaryLens India",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": [
+        "common/format.js",
+        "content/ui.js",
+        "content/extract.js",
+        "content/linkedin.js",
+        "content/jobs.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.naukri.com/*",
+        "https://www.indeed.com/*",
+        "https://in.indeed.com/*",
+        "https://www.instahyre.com/*",
+        "https://wellfound.com/*",
+        "https://boards.greenhouse.io/*",
+        "https://job-boards.greenhouse.io/*",
+        "https://jobs.lever.co/*",
+        "https://*.myworkdayjobs.com/*",
+        "https://jobs.ashbyhq.com/*",
+        "https://jobs.smartrecruiters.com/*"
+      ],
+      "js": [
+        "common/format.js",
+        "content/ui.js",
+        "content/extract.js",
+        "content/jobs.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
